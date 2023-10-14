@@ -22,4 +22,6 @@
   - H5-API
     - [x] 请求签名解析
     - [x] 请求签名验证
-### [快速开始]
+---
+
+## [点我快速开始](https://github.com/VTB-LINK/bianka/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
